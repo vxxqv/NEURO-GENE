@@ -1,5 +1,9 @@
 # NEURO-GENE
 
+[![Repository checks](https://github.com/vxxqv/NEURO-GENE/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/vxxqv/NEURO-GENE/actions/workflows/ci.yml)
+
+[Verification and examples](docs/verification.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md)
+
 [Project overview and example output](https://vxxqv.github.io/#neuro-gene)
 
 **NEURO-GENE** is a lightweight Python bioinformatics tool for prioritizing neuroplasticity-associated genes. It combines differential expression analysis with Pearson co-expression networks and NetworkX centrality scoring to identify potential hub genes that may play stronger roles in neuroplasticity-related pathways.
