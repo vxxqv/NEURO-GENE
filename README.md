@@ -37,7 +37,7 @@ Clone the repository and install the required Python packages:
 ```bash
 git clone https://github.com/vxxqv/NEURO-GENE.git
 cd NEURO-GENE
-pip install numpy pandas scipy networkx matplotlib seaborn
+python -m pip install -r requirements.txt
 ```
 
 ## Usage
